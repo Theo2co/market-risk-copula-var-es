@@ -1,0 +1,7 @@
+numpy
+pandas
+scipy
+seaborn
+copulae
+arch
+tqdm
